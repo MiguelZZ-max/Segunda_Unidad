@@ -1,0 +1,25 @@
+<resources>
+    <!-- Fondo pantalla -->
+    <color name="midni_background">#F3F5F8</color>
+
+    <!-- Top bar -->
+    <color name="midni_topbar">#FFFFFF</color>
+    <color name="midni_title">#2B6EF2</color>
+    <color name="midni_subtitle">#6B7280</color>
+
+    <!-- Tarjeta -->
+    <color name="midni_card_bg">#FFFFFF</color>
+    <color name="midni_divider">#E5E7EB</color>
+
+    <!-- Texto -->
+    <color name="midni_label">#374151</color>
+    <color name="midni_value">#111827</color>
+
+    <!-- Botón -->
+    <color name="midni_button">#132C4A</color>
+    <color name="midni_button_text">#FFFFFF</color>
+
+    <!-- Barra inferior 60s -->
+    <color name="midni_info_bar">#5B8CFF</color>
+    <color name="midni_info_text">#FFFFFF</color>
+</resources>

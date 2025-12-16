@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">MiDniU2</string>
+
+    <string name="title_midni">MIDNI</string>
+    <string name="alumno_nombre">Miguel Angel Rosales Calvillo</string>
+
+    <!-- Botón / mensajes -->
+    <string name="btn_show_dni">Mostrar tu DNI</string>
+    <string name="btn_hide_dni">Ocultar DNI</string>
+    <string name="toast_visible">DNI visible por 60 segundos</string>
+    <string name="toast_hidden">Tiempo terminado: DNI oculto</string>
+    <string name="hidden_value">••••••••</string>
+
+    <!-- Labels -->
+    <string name="lbl_dni">DNI</string>
+    <string name="lbl_apellidos">Apellidos</string>
+    <string name="lbl_nombre">Nombre</string>
+    <string name="lbl_nacimiento">Nacimiento</string>
+    <string name="lbl_sexo">Sexo</string>
+    <string name="lbl_validez">Validez</string>
+
+    <!-- Datos (REQUISITO: obtener del archivo string) -->
+    <string name="dni_value">99949991H</string>
+    <string name="apellidos_value">Mexicano Mexico</string>
+    <string name="nombre_value">Miguel</string>
+    <string name="nacimiento_value">09 / 04 / 2001</string>
+    <string name="sexo_value">M</string>
+    <string name="validez_value">08 / 11 / 2029</string>
+
+    <!-- Barra inferior -->
+    <string name="info_bar_prefix">Información visible:</string>
+    <string name="info_bar_suffix">segundos</string>
+</resources>
